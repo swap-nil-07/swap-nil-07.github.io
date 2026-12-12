@@ -252,3 +252,28 @@ select{appearance:none;background:#242a33 url("data:image/svg+xml,%3Csvg xmlns='
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 .stage img:not([data-view="motor-detail"]){mask-image:radial-gradient(ellipse 52% 52% at 50% 48%,#000 66%,#000b 80%,transparent 100%)}
 #menu-button svg{pointer-events:none}
+
+
+/* Reading rhythm: tidy paragraph blocks without forcing short summaries to justify. */
+@media (min-width: 721px) {
+  .split > div:first-child > p:not(.big),
+  #contact p,
+  .project-body p {
+    text-align: justify;
+    text-align-last: left;
+    line-height: 1.72;
+    text-wrap: pretty;
+  }
+  .education li p {
+    text-align: left;
+    line-height: 1.58;
+  }
+}
+@media (max-width: 720px) {
+  .split > div:first-child > p,
+  #contact p,
+  .project-body p {
+    text-align: left;
+    line-height: 1.65;
+  }
+}
