@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Swapnil Milon Mondal — Mechanical Engineering Portfolio</title>
+  <meta name="description" content="Mechanical engineering at Beijing Institute of Technology. Explore Swapnil Milon Mondal’s student work and plans for electric powertrains and intelligent chassis.">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="fonts/DMSans_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/motor.webp" as="image">
+  <link rel="stylesheet" href="portfolio.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2.4" y="4.5" width="19.2" height="15" rx="2.2"/><path d="m3 6 9 6.5L21 6"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.7-8 12-8 12S4 15.7 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="cap" viewBox="0 0 24 24"><path d="m1.5 9 10.5-5 10.5 5L12 14zM6 12v5c3.5 3 8.5 3 12 0v-5m4-3v7"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="more" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 6V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></symbol>
+</svg>
+<a class="skip" href="#projects">Skip to projects</a>
+<header class="top">
+  <div class="wrap nav-wrap">
+    <a class="mark" href="#home" aria-label="Swapnil Milon Mondal, home"><img src="assets/mark.svg" alt="SM" width="78" height="28"></a>
+    <nav id="links" aria-label="Main navigation">
+      <a href="#home" aria-current="location">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="button header-cv" href="Swapnil_Milon_Mondal_CV.pdf" download><svg><use href="#download"/></svg>Download CV</a>
+    <button id="menu-button" aria-label="Open navigation" aria-controls="links" aria-expanded="false"><svg><use href="#menu"/></svg></button>
+  </div>
+</header>
+<main>
+<section id="home" class="hero">
+ <div class="wrap hero-inner">
+  <div class="hero-copy">
+    <p class="eyebrow"><span></span>Mechanical engineering student</p>
+    <h1>Swapnil Milon<br>Mondal<span>.</span></h1>
+    <p class="intro">I’m a first-year student at <strong>Beijing Institute of Technology</strong> exploring electric powertrains, intelligent chassis and vehicle dynamics.</p>
+    <div class="links">
+      <a href="#projects" class="button primary">View projects</a>
+      <a href="#contact" class="button secondary"><svg><use href="#mail"/></svg>Get in touch</a>
+    </div>
+    <div class="meta"><span><svg><use href="#pin"/></svg>Beijing, China</span><i></i><span><svg><use href="#cap"/></svg>Class of 2030</span></div>
+  </div>
+  <figure class="gallery" aria-label="EV engineering concepts" aria-roledescription="carousel">
+    <div class="stage">
+      <img id="hero-img" src="assets/motor.webp" width="1760" height="1260" alt="Concept of an electric traction motor with exposed copper windings and a splined shaft." fetchpriority="high">
+    </div>
+    <figcaption>
+      <div class="pager">
+        <button class="round" aria-label="Previous concept render" data-gallery="-1"><svg><use href="#prev"/></svg></button>
+        <span class="slide-name" aria-live="polite" aria-atomic="true"><span id="render-name">EV traction motor</span><small>Concept render</small></span>
+        <button class="round" aria-label="Next concept render" data-gallery="1"><svg><use href="#next"/></svg></button>
+      </div>
+    </figcaption>
+  </figure>
+ </div>
+</section>
+<section id="projects" class="paper">
+ <div class="wrap section">
+   <div class="section-head">
+     <h2>Selected projects<span>.</span></h2>
+     <div class="filters" role="group" aria-label="Filter projects">
+       <button aria-pressed="true" data-filter="all">All</button>
+       <button aria-pressed="false" data-filter="ev">EV engineering</button>
+       <button aria-pressed="false" data-filter="cs">Computer science</button>
+     </div>
+   </div>
+   <div class="grid">
+    <article data-category="ev">
+      <button class="card" data-open="drive" aria-haspopup="dialog">
+        <span class="thumb"><img src="assets/chassis.webp" alt="Concept of a rolling electric chassis" width="784" height="561"><span class="expand"><svg><use href="#more"/></svg></span></span>
+        <span class="type">Design plan <i></i> Electric vehicles</span>
+        <span class="name">EV powertrain layout</span>
+        <span class="desc">How do the motor, gearbox and battery fit together? Explore the layout and try a gear ratio calculation.</span>
+      </button>
+    </article>
+    <article data-category="cs">
+      <button class="card" data-open="penta" aria-haspopup="dialog">
+        <span class="thumb"><img src="assets/campus.svg" alt="Illustrative campus route on an isometric map" width="900" height="600"><span class="expand"><svg><use href="#more"/></svg></span></span>
+        <span class="type">Course project <i></i> Fall 2026</span>
+        <span class="name">PentaByte</span>
+        <span class="desc">I helped teach search algorithms with Python examples, including a campus route with the fewest stops.</span>
+      </button>
+    </article>
+    <article data-category="ev">
+      <button class="card" data-open="ride" aria-haspopup="dialog">
+        <span class="thumb"><img src="assets/suspension.webp" alt="Concept detail of an EV wheel and suspension spring" width="1200" height="792"><span class="expand"><svg><use href="#more"/></svg></span></span>
+        <span class="type">Study plan <i></i> Vehicle dynamics</span>
+        <span class="name">Intelligent chassis</span>
+        <span class="desc">A proposed suspension study to compare ride comfort with fixed and adaptive damping.</span>
+      </button>
+    </article>
+   </div>
+   <p class="visually-hidden" id="filter-status" aria-live="polite"></p>
+   <p class="fine">The EV renders and interactive examples illustrate the project ideas. The CAD builds and vehicle tests are planned work.</p>
+ </div>
+</section>
+<section id="about" class="paper">
+ <div class="wrap section split">
+   <div>
+    <h2>About me<span>.</span></h2>
+    <p class="big">I’m Swapnil Milon Mondal <span lang="zh">（苏明）</span>, a mechanical engineering undergraduate from Bangladesh studying in Beijing.</p>
+    <p>My interest in electric vehicles starts with a simple question. How does the motion of a motor become motion at the wheels? I want to follow that path from a small part modelled in CAD to a complete drivetrain.</p>
+    <p>At BIT, I’ve also enjoyed making technical ideas easier to understand. For PentaByte, I worked on Python demonstrations, study materials and narration for a video tutorial.</p>
+   </div>
+   <div class="education">
+    <h3>Education</h3>
+    <ol>
+      <li><span class="date">2026 – 2030 · Expected</span><strong>Beijing Institute of Technology</strong><p>B.Eng. Mechanical Engineering · Liangxiang Campus</p></li>
+      <li><span class="date">2023 – 2025</span><strong>BAF Shaheen College Dhaka</strong><p>Higher Secondary Certificate in Science · GPA 5.00/5.00</p></li>
+      <li><span class="date">2018 – 2023</span><strong>Dakhin Sreepur Higher Secondary School</strong><p>Secondary School Certificate · GPA 5.00/5.00</p></li>
+    </ol>
+   </div>
+ </div>
+</section>
+<section id="skills" class="paper">
+ <div class="wrap section split">
+   <div><h2>Skills &amp; interests<span>.</span></h2>
+    <p class="big">I’m learning the basics of EV engineering, starting with how the battery, inverter and motor work together to drive the wheels.</p>
+    <h3>Academic results &amp; awards</h3>
+    <p>I earned a GPA of 5.00/5.00 in both the SSC and HSC examinations in Bangladesh. I also received a government scholarship after the SSC and an Outstanding Achievement certificate from Presidency University.</p>
+    <h3>Languages</h3>
+    <p>Bangla is my native language. I speak English, Hindi and Urdu, and I’m a beginner in Mandarin and German.</p>
+   </div>
+   <dl>
+     <div><dt>CAD</dt><dd>I’m learning Autodesk Inventor for 3D parts and assemblies. I plan to model a motor mount first.</dd></div>
+     <div><dt>Programming</dt><dd>I used Python to demonstrate sorting and graph search in PentaByte. I’m now learning C programming.</dd></div>
+     <div><dt>Simulation</dt><dd>I plan to learn MATLAB and Simulink for vehicle modelling, then move on to ANSYS simulation.</dd></div>
+     <div><dt>Research</dt><dd>I’m learning to read research papers, with a focus on suspension and ride comfort.</dd></div>
+     <div><dt>Tools I’ve used</dt><dd>VS Code, Google Colab, GitHub and PowerPoint</dd></div>
+   </dl>
+ </div>
+</section>
+<section id="contact">
+ <div class="wrap section">
+  <div><h2>Get in touch<span>.</span></h2>
+  <p>I’m interested in supervised undergraduate research and student teams working on electric vehicles. If you’re building a drivetrain or studying suspension, I’d love to hear from you.</p></div>
+  <div class="contact-actions">
+    <a id="email" href="mailto:swapnilmondalnil@gmail.com">swapnilmondalnil@gmail.com</a>
+    <button class="round" id="copy-mail" aria-label="Copy email address" title="Copy email address"><svg><use href="#copy"/></svg></button>
+    <span role="status" id="copied"></span>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Swapnil Milon Mondal</span><a href="#home">Back to top</a></div></footer>
+
+<dialog id="project" aria-labelledby="dialog-heading">
+ <div class="project-inner">
+  <button class="close round" aria-label="Close project"><svg><use href="#x"/></svg></button>
+  <img id="dialog-image" alt="">
+  <div class="project-body">
+   <span id="project-kind" class="type"></span>
+   <h2 id="dialog-heading"></h2>
+   <div id="project-detail"></div>
+  </div>
+ </div>
+</dialog>
+<template id="drive">
+ <p>I plan to start with a motor mount in Autodesk Inventor. Once I can dimension the bracket, I’ll place a simplified motor, reduction gearbox and battery enclosure in a chassis assembly.</p>
+ <h3>From motor speed to wheel speed</h3>
+ <p>Try a fixed motor speed of 6,000 rpm. Increasing the reduction ratio slows the wheel. This example assumes a single reduction stage and no slip.</p>
+ <div class="demo">
+   <label for="ratio">Reduction ratio <output id="ratio-value" for="ratio">8 : 1</output></label>
+   <input id="ratio" type="range" min="4" max="12" step="1" value="8">
+   <div class="result"><span>Wheel speed</span><output id="wheel" for="ratio">750 rpm</output></div>
+ </div>
+ <h3>Planned deliverables</h3>
+ <p>A dimensioned bracket drawing, an exploded assembly, and a C program that checks wheel speed at three ratios.</p>
+</template>
+<template id="penta">
+ <p>As content and video tutorials lead for Team PentaByte at BIT, I developed Python examples for data structures, sorting and searching. I contributed slides and study material and recorded the narration for a video tutorial.</p>
+ <h3>Try the campus route example</h3>
+ <p>In this illustrative network, every connection counts as one step. Breadth-first search checks all nearby stops before looking farther away, so it finds a path with the fewest connections.</p>
+ <div class="demo">
+  <label for="destination">From the gate to
+   <select id="destination"><option>Library</option><option>Lab</option><option>Café</option><option>Hall</option></select>
+  </label>
+  <svg class="network" role="img" aria-label="Illustrative campus connections" viewBox="0 0 400 160"></svg>
+  <output id="path" for="destination"></output>
+ </div>
+ <p>A route with fewer connections can still take longer to walk. For walking time, each path would need its own time estimate.</p>
+</template>
+<template id="ride">
+ <p>I want to understand how a suspension can soften the impact of a bump while keeping wheel movement under control. My starting point will be a quarter-car simulation of one corner of the vehicle.</p>
+ <h3>What I plan to compare</h3>
+ <div class="test-plan">
+  <div><strong>Fixed damping</strong><p>Run one road profile with a constant damping setting and record body acceleration and suspension travel.</p></div>
+  <div><strong>Adaptive damping</strong><p>Switch between two damping levels in simulation using body and wheel velocity. Keep the road profile and load unchanged.</p></div>
+ </div>
+ <h3>How I’ll evaluate it</h3>
+ <p>I’ll compare peak body acceleration, settling time and maximum suspension travel, then repeat the test on a second road profile. The goal is to understand the trade-off between comfort and suspension travel.</p>
+</template>
+</body></html>
