@@ -72,6 +72,7 @@
        <button aria-pressed="true" data-filter="all">All</button>
        <button aria-pressed="false" data-filter="ev">EV engineering</button>
        <button aria-pressed="false" data-filter="cs">Computer science</button>
+       <button aria-pressed="false" data-filter="design">Design</button>
      </div>
    </div>
    <div class="grid">
@@ -99,9 +100,17 @@
         <span class="desc">A proposed suspension study to compare ride comfort with fixed and adaptive damping.</span>
       </button>
     </article>
+    <article data-category="design">
+      <button class="card" data-open="jet" aria-haspopup="dialog">
+        <span class="thumb"><img src="assets/jet-engine.webp" alt="Concept illustration of a turbofan jet engine" width="1280" height="818"><span class="expand"><svg><use href="#more"/></svg></span></span>
+        <span class="type">Planned <i></i> Independent CAD</span>
+        <span class="name">Jet engine design</span>
+        <span class="desc">I plan to design a jet engine in Autodesk Inventor, starting with the fan assembly.</span>
+      </button>
+    </article>
    </div>
    <p class="visually-hidden" id="filter-status" aria-live="polite"></p>
-   <p class="fine">The EV renders and interactive examples illustrate the project ideas. The CAD builds and vehicle tests are planned work.</p>
+   <p class="fine">The EV and jet engine renders illustrate project ideas. The CAD models and vehicle tests are planned work.</p>
  </div>
 </section>
 <section id="about" class="paper">
@@ -199,5 +208,15 @@
  </div>
  <h3>How I’ll evaluate it</h3>
  <p>I’ll compare peak body acceleration, settling time and maximum suspension travel, then repeat the test on a second road profile. The goal is to understand the trade-off between comfort and suspension travel.</p>
+</template>
+<template id="jet">
+ <p>I want to design my own jet engine model in Autodesk Inventor. My first challenge will be fitting a set of curved fan blades inside a circular casing.</p>
+ <h3>My design plan</h3>
+ <div class="test-plan">
+  <div><strong>Model the fan</strong><p>I’ll sketch a single blade, give it a twist in 3D and use a circular pattern to arrange the blades around the hub.</p></div>
+  <div><strong>Check the fit</strong><p>I’ll add the casing and use a section view to check the gap between the blade tips and the inner wall.</p></div>
+ </div>
+ <h3>What I’ll share</h3>
+ <p>I’ll post the finished CAD assembly and an exploded view here. The image above is a concept illustration.</p>
 </template>
 </body></html>
