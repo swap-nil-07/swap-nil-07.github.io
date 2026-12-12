@@ -257,6 +257,8 @@ select{appearance:none;background:#242a33 url("data:image/svg+xml,%3Csvg xmlns='
 /* Reading rhythm: tidy paragraph blocks without forcing short summaries to justify. */
 @media (min-width: 721px) {
   .split > div:first-child > p:not(.big),
+  #skills .split > div:first-child > p,
+  #skills dd,
   #contact p,
   .project-body p {
     text-align: justify;
@@ -271,6 +273,7 @@ select{appearance:none;background:#242a33 url("data:image/svg+xml,%3Csvg xmlns='
 }
 @media (max-width: 720px) {
   .split > div:first-child > p,
+  #skills dd,
   #contact p,
   .project-body p {
     text-align: left;
